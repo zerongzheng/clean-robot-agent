@@ -1,0 +1,18 @@
+#向量数据库表名
+collection_name: agent
+#向量数据库存储位置
+persist_directory: chroma_db
+
+k: 3
+#数据来源
+data_path: data
+#已经存入md5的文件夹
+md5_hex_store: md5.txt
+#允许读取文件类型
+allow_knowledge_file_type: ['txt','pdf']
+
+#文本分割器配置
+chunk_size: 200
+chunk_overlap: 20
+separators: ["\n\n","\n",".","!","?","。","！","？"," ",""]
+

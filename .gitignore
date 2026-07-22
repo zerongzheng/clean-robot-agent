@@ -1,0 +1,33 @@
+# PyCharm 本地配置
+.idea/
+*.iml
+*.iws
+*.ipr
+shelf/
+dataSources/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyd
+*.log
+
+# 向量数据库 Chroma
+chroma_db/
+chroma.sqlite3
+*.bin
+*.pickle
+
+# 环境、密钥文件
+.env
+.flaskenv
+*.yaml.local
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# AI模型、用户上传资源
+dlmodel/*.pth
+media/
